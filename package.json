@@ -1,0 +1,24 @@
+{
+  "scripts": {
+    "api": "ts-node src/api.ts",
+    "indexer": "ts-node src/index.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clickhouse/client": "^1.17.0",
+    "@envio-dev/hypersync-client": "^1.1.0",
+    "@polymarket/ctf-utils": "^1.0.1",
+    "@supabase/supabase-js": "^2.100.1",
+    "dotenv": "^17.3.1",
+    "ethers": "^6.16.0",
+    "express": "^5.2.1",
+    "ioredis": "^5.10.1",
+    "node-cache": "^5.1.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
